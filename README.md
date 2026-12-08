@@ -1,3 +1,26 @@
+# slide-presenter — 발표자 화면이 있는 테마형 웹 슬라이드
+
+[lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill)(MIT)을 포크해 **스킬 이름과 호출 조건만** 바꾼 저장소입니다. 본문·템플릿은 원작 그대로이고, 원작자 표시는 `LICENSE`에 있습니다.
+
+- 테마 36개 · 배치 36종 · 애니메이션 47종 · 완성 덱 템플릿 15종
+- **S키 발표자 화면**: 현재 장 · 다음 장 · 대본 · 타이머 (두 창이 함께 넘어감)
+
+## 왜 이름을 바꿨나
+| 스킬 | 이렇게 말할 때 |
+|---|---|
+| web-slide-html (기본) | «슬라이드 만들어줘», «발표자료», «연수자료» |
+| slide-style-picker | «스타일 골라서», «시안 여러 개 보여줘», «PPT 파일을 웹 슬라이드로 바꿔줘» |
+| **slide-presenter** (이것) | «발표자 모드», «대본 보면서 발표», «테마 바꿔서» |
+| lecture-slide-html | 빈칸 공개·강사 대본이 있는 수업 강의 화면 |
+
+## 설치
+- Claude Code: `git clone https://github.com/kimju1416/slide-presenter.git ~/.claude/skills/slide-presenter`
+- claude.ai 업로드: 저장소의 `slide-presenter.zip`을 스킬 업로드 화면에 올립니다.
+
+원작 업데이트 받기: `git remote add upstream https://github.com/lewislulu/html-ppt-skill.git && git pull upstream main` (SKILL.md 머리말 충돌은 이 저장소 쪽을 남깁니다.)
+
+---
+
 # html-ppt — HTML PPT Studio
 
 > A world-class AgentSkill for producing professional HTML presentations in

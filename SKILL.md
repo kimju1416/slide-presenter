@@ -1,6 +1,6 @@
 ---
-name: html-ppt
-description: HTML PPT Studio — author professional static HTML presentations in many styles, layouts, and animations, all driven by templates. Use when the user asks for a presentation, PPT, slides, keynote, deck, slideshow, "幻灯片", "演讲稿", "做一份 PPT", "做一份 slides", a reveal-style HTML deck, a 小红书 图文, or any kind of multi-slide pitch/report/sharing document that should look tasteful and be usable with keyboard navigation. Triggers include keywords like "presentation", "ppt", "slides", "deck", "keynote", "reveal", "slideshow", "幻灯片", "演讲稿", "分享稿", "小红书图文", "talk slides", "pitch deck", "tech sharing", "technical presentation".
+name: slide-presenter
+description: "테마 36개·배치 36종·애니메이션 47종 템플릿과 발표자 화면(S키: 현재 장·다음 장·대본·타이머, 두 창 동기화)이 있는 단일 HTML 발표 슬라이드(원작 lewislulu/html-ppt-skill, MIT). 사용자가 «발표자 모드», «발표자 화면», «대본 보면서 발표», «타이머 보면서 발표», «테마 골라서», «테마 바꿔서», «html-ppt», «slide-presenter로», «세로 카드 이미지(샤오훙수 图文)»라고 할 때만 이 스킬을 쓴다. 그냥 «슬라이드 만들어줘»·«발표자료»·«연수자료»는 web-slide-html, 스타일 시안 고르기·PPT 변환은 slide-style-picker, 빈칸 공개형 수업 강의는 lecture-slide-html 담당이다. Use only when the user explicitly asks for presenter mode / speaker script / timer, a named theme, or names html-ppt / slide-presenter."
 ---
 
 # html-ppt — HTML PPT Studio
